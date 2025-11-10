@@ -1,10 +1,12 @@
 
 const express = require('express');
-const {createUser, getAllData} = require('./user.controller');
+const {createUser,loginUser, getAlluser} = require('./user.controller');
 const router = express.Router();
 
 router.post('/create', createUser);
-router.get('/get', getAllData );
+router.post('/login',loginUser);
+router.get('/get-user', getAlluser );
+
 
 module.exports = router;
 
@@ -12,13 +14,6 @@ module.exports = router;
 
 
 
-// const express = require('express');
-// const { createUser } = require('./user.controller');
-// const router = express.Router();
-
-// router.post('/create', createUser);
-
-// module.exports = router;
 
 
 
